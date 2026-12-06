@@ -1,3 +1,3 @@
-Nume: Aanei Ana Maria
-GitHub: anamariaaanei
+Name: Aanei Ana Maria
+GitHub: @anamariaaanei
 Role: invat momentan
