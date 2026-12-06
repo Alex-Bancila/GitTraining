@@ -1,3 +1,3 @@
 Name: Robert Penciuc
-GitHub: penciuc-robert
+GitHub: @penciuc-robert
 Role: Hi my name is chicha chicha slim shady
