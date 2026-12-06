@@ -1,3 +1,3 @@
 Name: Robert Penciuc
-GitHub: @Just-INF
+GitHub: penciuc-robert
 Role: Hi my name is chicha chicha slim shady
